@@ -24,22 +24,22 @@
 
 // Шаг 3
 
-// int age = 70;
-// if (age <13)
-// {
-//     Console.WriteLine("Ребенок");
-// }
-// else if(age < 18)
-// {
-//     Console.WriteLine("Подросток");
-// }else if (age >= 60)
-// {
-//     Console.WriteLine("Пенсионер");
-// }
-// else
-// {
-//     Console.WriteLine("Взрослый");
-// }
+int age = 70;
+if (age <13)
+{
+    Console.WriteLine("Ребенок");
+}
+else if(age < 18)
+{
+    Console.WriteLine("Подросток");
+}else if (age >= 60)
+{
+    Console.WriteLine("Пенсионер");
+}
+else
+{
+    Console.WriteLine("Взрослый");
+}
 
 
 
@@ -157,42 +157,42 @@
 
 // Вариант 10
 
-Console.Write("Введите возраст пассажира: ");
-int age = int.Parse(Console.ReadLine());
+// Console.Write("Введите возраст пассажира: ");
+// int age = int.Parse(Console.ReadLine());
 
-Console.Write("Введите тип места (плацкарт, купе, св): ");
-string s = Console.ReadLine();
+// Console.Write("Введите тип места (плацкарт, купе, св): ");
+// string s = Console.ReadLine();
 
-double a = 0;
+// double a = 0;
 
-if (s == "плацкарт")
-{
-    a = 1000;
-}
-else if (s == "купе")
-{
-    a = 2000;
-}
-else if (s == "св")
-{
-    a = 3000;
-}
-else
-{
-    Console.WriteLine("Ошибка: неверное место");
-    return;
-}
-if (age < 10)
-{
-    a = a / 2; // Скидка 50% (делим на 2)
-}
-else if (age >= 18 && age <= 25)
-{
-    a = a - (a * 0.3); // Скидка 30% (вычитаем 30% от цены)
-}
-else if (age >= 60)
-{
-    a = a - (a * 0.4); // Скидка 40% (вычитаем 40%)
-}
+// if (s == "плацкарт")
+// {
+//     a = 1000;
+// }
+// else if (s == "купе")
+// {
+//     a = 2000;
+// }
+// else if (s == "св")
+// {
+//     a = 3000;
+// }
+// else
+// {
+//     Console.WriteLine("Ошибка: неверное место");
+//     return;
+// }
+// if (age < 10)
+// {
+//     a = a / 2; // Скидка 50% (делим на 2)
+// }
+// else if (age >= 18 && age <= 25)
+// {
+//     a = a - (a * 0.3); // Скидка 30% (вычитаем 30% от цены)
+// }
+// else if (age >= 60)
+// {
+//     a = a - (a * 0.4); // Скидка 40% (вычитаем 40%)
+// }
 
-Console.WriteLine($"Итоговая стоимость билета: {a} руб.");
+// Console.WriteLine($"Итоговая стоимость билета: {a} руб.");
